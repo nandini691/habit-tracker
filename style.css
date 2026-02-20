@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    transition:0.4s;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    text-align:center;
+    width:500px;
+    transition:0.4s;
+}
+
+h1{
+    margin-bottom:15px;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+#themeBtn{
+    padding:8px 15px;
+    border:none;
+    background:#4f46e5;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+#themeBtn:hover{
+    background:#4338ca;
+}
+
+.calendar{
+    display:grid;
+    grid-template-columns:repeat(7,60px);
+    gap:10px;
+    justify-content:center;
+}
+
+.day{
+    width:60px;
+    height:60px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    background:#e5e7eb;
+    transition:0.3s;
+}
+
+.day:hover{
+    transform:scale(1.1);
+}
+
+.today{
+    border:3px solid #f59e0b;
+}
+
+/* Heatmap Colors */
+.level-1{ background:#bbf7d0; }
+.level-2{ background:#4ade80; color:white; }
+.level-3{ background:#16a34a; color:white; }
+
+/* Dark Mode */
+.dark{
+    background:#111827;
+}
+
+.dark .container{
+    background:#1f2937;
+    color:white;
+}
+
+.dark .day{
+    background:#374151;
+}
+#resetBtn{
+    padding:8px 15px;
+    border:none;
+    background:#ef4444;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:20px;
+    margin-left:10px;
+    transition:0.3s;
+}
+
+#resetBtn:hover{
+    background:#dc2626;
+}
+
